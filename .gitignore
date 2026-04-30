@@ -1,0 +1,12 @@
+build/ 
+.vs/ 
+Debug/ 
+Release/ 
+*.pdb 
+*.obj 
+*.lib 
+*.dll 
+*.exe 
+*.user 
+*.log 
+.DS_Store 
